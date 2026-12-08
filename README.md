@@ -1,7 +1,30 @@
 ### Hi there 👋 I'm Steve
 
 # 💫 About Me:
-Software engineer building APIs, beautiful responsive user interfaces, mobile apps and distributed systems with Node.js, TypeScript, React native, Flutter, PostgreSQL and other technologies. Fintech background (Aella MFB, ProvidusUnity Bank). Into system design, clean architecture, and things that do not fall over at scale.
+# Stephen Oyeyemi
+
+Backend engineer based in Lagos, Nigeria. Open to remote roles.
+
+I build payment and transaction systems in Node.js, TypeScript and PostgreSQL.
+At Aella Microfinance Bank I built the transaction validation service behind
+13M+ monthly transactions, 2M active users and 99.9% uptime. Currently a
+Backend Application Developer at ProvidusBank (contract).
+
+## Selected projects
+
+- **MediCore HMS**: multi-tenant hospital management platform with a triage engine, lab uploads and doctor review workflow. Node.js, TypeScript, PostgreSQL.
+- **SchoolOS**: multi-tenant school SaaS with AES-256-GCM field encryption, timetable conflict detection and Redis caching.
+- **Lockwise**: estate access management with WebSockets, NFC, OAuth and payment webhooks.
+- **Traka**: logistics platform on PostgreSQL, Redis and MongoDB, with Jest tests and Swagger docs.
+
+## Stack
+
+- **Production:** Node.js, TypeScript, PostgreSQL, Redis, Docker, REST, WebSockets, Jest
+- **Project work:** MongoDB, AWS (EC2, S3, Lambda, RDS, IAM), Fastify
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/stephenoyeyemi) | stephenoyeyemi@gmail.com
 
 ## 🌐 Let's connect on social media:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/stephenoyeyemi) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/stevesdiary_) 
